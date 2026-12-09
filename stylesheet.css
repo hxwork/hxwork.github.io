@@ -78,6 +78,10 @@ strong {
   text-align: center;
 }
 
+.hiring {
+  color: #c00;
+}
+
 .header-links a + a::before {
   content: " / ";
   color: var(--text);
